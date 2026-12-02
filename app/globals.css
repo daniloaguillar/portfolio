@@ -85,7 +85,14 @@ body {
   gap: 20px;
   padding-right: 20px;
 }
-.marquee:hover .marquee-track,
+/* No celular as peças são menores, então a volta precisa ser mais curta */
+@media (max-width: 767px) {
+  .marquee-track { animation-duration: 35s; }
+}
+/* Pausa só onde existe mouse; no celular o toque deixava a faixa parada */
+@media (hover: hover) {
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+}
 .marquee:focus-within .marquee-track {
   animation-play-state: paused;
 }
