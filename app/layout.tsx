@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Danilo Aguillar",
   },
   description:
-    "Portfólio de Danilo Aguillar, designer gráfico e de interfaces. Identidade visual, landing pages e lojas Shopify, a marca e o site feitos pela mesma pessoa.",
+    "Portfólio de Danilo Aguillar, designer gráfico e de interfaces. Identidade visual, landing pages e e-commerce, a marca e o site feitos pela mesma pessoa.",
   keywords: [
     "designer gráfico",
     "UI/UX designer",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Danilo Aguillar | Designer de UI/UX e Identidade Visual",
-    description: "Desenho marcas e coloco elas no ar. Identidade visual, landing pages e lojas Shopify.",
+    description: "Desenho marcas e coloco elas no ar. Identidade visual, landing pages e e-commerce.",
     url: BASE_URL,
     siteName: "Danilo Aguillar",
     locale: "pt_BR",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Danilo Aguillar | Designer de UI/UX e Identidade Visual",
-    description: "Desenho marcas e coloco elas no ar. Identidade visual, landing pages e lojas Shopify.",
+    description: "Desenho marcas e coloco elas no ar. Identidade visual, landing pages e e-commerce.",
     images: ["/og-image.jpg"],
   },
   robots: {
@@ -98,7 +98,7 @@ export default function RootLayout({
               name: "Danilo Aguillar",
               jobTitle: "Designer de UI/UX e Identidade Visual",
               description:
-                "Designer gráfico e de interfaces. Identidade visual, landing pages e lojas Shopify.",
+                "Designer gráfico e de interfaces. Identidade visual, landing pages e e-commerce.",
               url: "https://www.daniloaguillar.com.br",
               image: "https://www.daniloaguillar.com.br/danilo.webp",
               knowsAbout: [

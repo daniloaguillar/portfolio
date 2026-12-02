@@ -9,7 +9,7 @@ export const translations = {
     },
     hero: {
       title: "Desenho marcas e coloco elas no ar.",
-      sub: "Identidade visual, landing pages e lojas Shopify. A marca e o site saem da mesma mesa.",
+      sub: "Identidade visual, landing pages e e-commerce. A marca e o site saem da mesma mesa.",
       cta: "Ver projetos",
     },
     projects: {
@@ -124,7 +124,7 @@ export const translations = {
     },
     hero: {
       title: "I design brands and put them online.",
-      sub: "Visual identity, landing pages and Shopify stores. The brand and the site come off the same desk.",
+      sub: "Visual identity, landing pages and e-commerce. The brand and the site come off the same desk.",
       cta: "See projects",
     },
     projects: {
@@ -239,7 +239,7 @@ export const translations = {
     },
     hero: {
       title: "Diseño marcas y las pongo en línea.",
-      sub: "Identidad visual, landing pages y tiendas Shopify. La marca y el sitio salen de la misma mesa.",
+      sub: "Identidad visual, landing pages y e-commerce. La marca y el sitio salen de la misma mesa.",
       cta: "Ver proyectos",
     },
     projects: {

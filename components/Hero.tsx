@@ -11,7 +11,7 @@ function scrollToProjects() {
 
 // Peças reais que passam na faixa. `ratio` = largura / altura da imagem.
 const PIECES = [
-  { href: "/projetos/evida", src: "/evida.webp", alt: "Evida, loja Shopify", ratio: 1680 / 802 },
+  { href: "/projetos/evida", src: "/evida.webp", alt: "Evida, e-commerce", ratio: 1680 / 802 },
   { href: "/projetos/capitalconsorcio", src: "/hero-capital.webp", alt: "Capital Consórcio, papelaria", ratio: 1400 / 788 },
   { href: "/#criativos", src: "/criativos/open-your-eyes-thumb.webp", alt: "Open your eyes, arte autoral", ratio: 4 / 5 },
   { href: "/projetos/fagulha", src: "/fagulha.webp", alt: "Estúdio Fagulha, site", ratio: 1680 / 802 },
