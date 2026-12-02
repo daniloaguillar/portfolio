@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Danilo Aguillar",
   },
   description:
-    "Portfólio de Danilo Aguillar, designer gráfico e de interfaces. Crio sites, landing pages e identidades visuais com capricho no visual e foco em resultado.",
+    "Portfólio de Danilo Aguillar, designer gráfico e de interfaces. Identidade visual, landing pages e lojas Shopify, a marca e o site feitos pela mesma pessoa.",
   keywords: [
     "designer gráfico",
     "UI/UX designer",
@@ -43,14 +43,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Danilo Aguillar | Designer de UI/UX e Identidade Visual",
-    description: "Design que resolve. Sites que ficam na memória.",
+    description: "Desenho marcas e coloco elas no ar. Identidade visual, landing pages e lojas Shopify.",
     url: BASE_URL,
     siteName: "Danilo Aguillar",
     locale: "pt_BR",
     type: "website",
     images: [
       {
-        url: "/juliana-goes.webp",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Danilo Aguillar | Designer de UI/UX e Identidade Visual",
@@ -60,8 +60,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Danilo Aguillar | Designer de UI/UX e Identidade Visual",
-    description: "Design que resolve. Sites que ficam na memória.",
-    images: ["/juliana-goes.webp"],
+    description: "Desenho marcas e coloco elas no ar. Identidade visual, landing pages e lojas Shopify.",
+    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,
@@ -98,7 +98,7 @@ export default function RootLayout({
               name: "Danilo Aguillar",
               jobTitle: "Designer de UI/UX e Identidade Visual",
               description:
-                "Designer gráfico e de interfaces. Crio sites, landing pages e identidades visuais com capricho no visual e foco em resultado.",
+                "Designer gráfico e de interfaces. Identidade visual, landing pages e lojas Shopify.",
               url: "https://www.daniloaguillar.com.br",
               image: "https://www.daniloaguillar.com.br/danilo.webp",
               knowsAbout: [

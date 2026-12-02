@@ -1,10 +1,12 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { useLanguage } from "@/lib/LanguageContext";
 import { getProjectBySlug, allProjects } from "@/lib/projects";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Close } from "@/components/icons";
 
 function ImageLightbox({
   src,
@@ -39,14 +41,17 @@ function ImageLightbox({
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="fixed inset-0 z-[200] bg-black/97 flex flex-col items-center justify-center p-4"
+      className="fixed inset-0 z-[200] bg-offwhite/95 flex flex-col items-center justify-center p-4"
+      role="dialog"
+      aria-modal="true"
       onClick={onClose}
     >
       <button
         onClick={onClose}
-        className="absolute top-5 right-6 text-white/50 hover:text-white text-2xl z-10 transition-colors"
+        className="absolute top-4 right-4 p-3 text-black/70 hover:text-black z-10 transition-colors"
+        aria-label="Fechar"
       >
-        ✕
+        <Close />
       </button>
 
       <div
@@ -58,9 +63,10 @@ function ImageLightbox({
           <button
             onClick={() => onPageChange!(Math.max(0, current - 1))}
             disabled={current === 0}
-            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 flex items-center justify-center w-10 h-10 rounded-full border border-white/20 text-white/60 hover:text-white hover:border-white/60 disabled:opacity-20 disabled:cursor-not-allowed transition-colors bg-black/40 shrink-0"
+            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 flex items-center justify-center w-10 h-10 rounded-full border border-black/25 text-black/75 hover:text-black hover:border-black/60 disabled:opacity-30 disabled:cursor-not-allowed transition-colors bg-offwhite/40 shrink-0"
+            aria-label="Anterior"
           >
-            ←
+            <ArrowLeft />
           </button>
         )}
 
@@ -83,19 +89,20 @@ function ImageLightbox({
           <button
             onClick={() => onPageChange!(Math.min(total - 1, current + 1))}
             disabled={current === total - 1}
-            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 flex items-center justify-center w-10 h-10 rounded-full border border-white/20 text-white/60 hover:text-white hover:border-white/60 disabled:opacity-20 disabled:cursor-not-allowed transition-colors bg-black/40 shrink-0"
+            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 flex items-center justify-center w-10 h-10 rounded-full border border-black/25 text-black/75 hover:text-black hover:border-black/60 disabled:opacity-30 disabled:cursor-not-allowed transition-colors bg-offwhite/40 shrink-0"
+            aria-label="Próximo"
           >
-            →
+            <ArrowRight />
           </button>
         )}
       </div>
 
       {isCarousel && (
         <div
-          className="mt-4 text-sm text-white/40 font-sans"
+          className="mt-4 text-sm text-black/70 font-sans tabular-nums"
           onClick={(e) => e.stopPropagation()}
         >
-          {current + 1} / {total}
+          {current + 1} de {total}
         </div>
       )}
     </motion.div>
@@ -160,92 +167,72 @@ function ManualCarousel({
         </div>
 
         {/* Expand hint */}
-        <div className="absolute bottom-4 right-4 text-xs font-sans tracking-wide select-none pointer-events-none" style={{ color: "rgba(37,37,37,0.35)" }}>
+        <div className="absolute bottom-4 right-4 text-xs font-sans select-none pointer-events-none text-offwhite/65">
           {expandLabel}
         </div>
 
-        {/* Prev arrow */}
-        <button
-          onClick={prev}
-          className="absolute left-4 top-1/2 -translate-y-1/2 z-10 flex items-center justify-center w-10 h-10 rounded-full border transition-all duration-200"
-          style={{ color: "#252525", borderColor: "rgba(37,37,37,0.25)", background: "rgba(37,37,37,0.06)" }}
-          onMouseEnter={e => (e.currentTarget.style.background = "rgba(37,37,37,0.13)")}
-          onMouseLeave={e => (e.currentTarget.style.background = "rgba(37,37,37,0.06)")}
-        >
-          ←
-        </button>
-        {/* Next arrow */}
-        <button
-          onClick={next}
-          className="absolute right-4 top-1/2 -translate-y-1/2 z-10 flex items-center justify-center w-10 h-10 rounded-full border transition-all duration-200"
-          style={{ color: "#252525", borderColor: "rgba(37,37,37,0.25)", background: "rgba(37,37,37,0.06)" }}
-          onMouseEnter={e => (e.currentTarget.style.background = "rgba(37,37,37,0.13)")}
-          onMouseLeave={e => (e.currentTarget.style.background = "rgba(37,37,37,0.06)")}
-        >
-          →
-        </button>
-
         {/* Progress bar */}
         {isRunning && (
-          <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-white/10">
+          <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-offwhite/10">
             <motion.div
               key={`${current}-${isRunning}`}
-              className="h-full bg-accent"
-              initial={{ width: "0%" }}
-              animate={{ width: "100%" }}
+              className="h-full bg-accent origin-left"
+              initial={{ scaleX: 0 }}
+              animate={{ scaleX: 1 }}
               transition={{ duration: 5, ease: "linear" }}
             />
           </div>
         )}
       </div>
 
-      {/* Dots + counter below */}
-      <div className="flex items-center justify-center gap-3 mt-5">
-        <span className="text-xs text-[#252525]/30 font-sans tabular-nums w-12 text-right">
-          {current + 1} / {pages.length}
+      {/* Controls below the stage */}
+      <div className="flex items-center justify-center gap-4 md:gap-6 mt-5">
+        <button onClick={prev} className="flex items-center justify-center w-11 h-11 shrink-0 rounded-full border border-offwhite/25 text-offwhite hover:bg-offwhite/10 hover:border-offwhite/50 transition-colors duration-200" aria-label="Página anterior">
+          <ArrowLeft />
+        </button>
+        <span className="text-xs text-offwhite/65 font-sans tabular-nums">
+          {current + 1} de {pages.length}
         </span>
-        <div className="flex gap-1.5">
+        <div className="hidden sm:flex gap-1.5">
           {pages.map((_, i) => (
             <button
               key={i}
               onClick={() => goTo(i)}
-              className={`h-1.5 rounded-full transition-all duration-300 ${
-                i === current ? "bg-accent w-4" : "bg-[#252525]/20 hover:bg-[#252525]/40 w-1.5"
+              className={`h-1.5 rounded-full transition-[width,background-color] duration-300 ${
+                i === current ? "bg-accent w-4" : "bg-offwhite/25 hover:bg-offwhite/50 w-1.5"
               }`}
+              aria-label={`Página ${i + 1}`}
             />
           ))}
         </div>
-        <span className="w-12" />
+        <button onClick={next} className="flex items-center justify-center w-11 h-11 shrink-0 rounded-full border border-offwhite/25 text-offwhite hover:bg-offwhite/10 hover:border-offwhite/50 transition-colors duration-200" aria-label="Próxima página">
+          <ArrowRight />
+        </button>
       </div>
     </div>
   );
 }
 
-function NextProjectBar({ currentSlug }: { currentSlug: string }) {
-  const router = useRouter();
+function NextProjectBar({ currentSlug, label }: { currentSlug: string; label: string }) {
   const { locale } = useLanguage();
   const idx = allProjects.findIndex((p) => p.key === currentSlug);
   const next = allProjects[(idx + 1) % allProjects.length];
 
   return (
-    <section className="border-t border-offwhite/8 bg-black">
-      <button
-        onClick={() => router.push(`/projetos/${next.key}`)}
-        className="w-full group px-6 md:px-12 py-12 md:py-16 flex items-center justify-between max-w-7xl mx-auto"
+    <section className="border-t border-offwhite/10 bg-black">
+      <Link
+        href={`/projetos/${next.key}`}
+        className="group w-full px-6 md:px-12 py-12 md:py-16 flex items-center justify-between gap-6 max-w-7xl mx-auto"
       >
-        <div className="text-left">
-          <p className="text-xs tracking-[0.2em] uppercase text-offwhite/55 font-sans mb-2">
-            Próximo projeto
-          </p>
-          <p className="font-display text-2xl md:text-4xl font-light text-offwhite group-hover:text-accent transition-colors duration-300">
+        <div>
+          <p className="text-sm text-offwhite/65 font-sans mb-2">{label}</p>
+          <p className="font-display text-2xl md:text-4xl font-light text-offwhite group-hover:text-accent transition-colors duration-200">
             {next.name}
           </p>
-          <p className="text-xs text-offwhite/40 font-sans mt-1">{next.type[locale]}</p>
+          <p className="text-sm text-offwhite/65 font-sans mt-1">{next.type[locale]}</p>
         </div>
-        <span className="text-3xl font-bold text-accent group-hover:translate-x-2 transition-all duration-300">
-          →
-        </span>
-      </button>
+        <ArrowRight size={32} className="shrink-0 text-accent transition-transform duration-200 group-hover:translate-x-2" />
+      </Link>
     </section>
   );
 }
@@ -270,14 +257,15 @@ export default function ProjectPageContent({ slug }: { slug: string }) {
 
   if (!project) {
     return (
-      <main className="min-h-screen bg-black flex items-center justify-center pt-20">
+      <main className="min-h-svh bg-black flex items-center justify-center pt-20">
         <div className="text-center">
-          <p className="text-offwhite/50 font-sans mb-6">Projeto não encontrado.</p>
+          <p className="text-offwhite/75 font-sans mb-6">Esse projeto não existe ou mudou de endereço.</p>
           <button
             onClick={() => router.push("/#projetos")}
-            className="text-accent font-sans text-sm hover:underline"
+            className="inline-flex items-center gap-2 text-accent font-sans text-sm hover:underline"
           >
-            ← Voltar ao portfólio
+            <ArrowLeft />
+            Voltar ao portfólio
           </button>
         </div>
       </main>
@@ -303,87 +291,36 @@ export default function ProjectPageContent({ slug }: { slug: string }) {
 
   return (
     <>
-      <main className="min-h-screen bg-black pt-20 md:pt-24">
-        {/* ── Hero section ── */}
-        <section className="relative bg-black overflow-hidden">
-          {/* Grid pattern, same as home hero, 15% less opacity (0.06 vs 0.07) */}
-          <div
-            className="absolute inset-0 opacity-[0.06]"
-            style={{
-              backgroundImage: `linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px)`,
-              backgroundSize: "80px 80px",
-            }}
-          />
-
-          <div className="relative z-10">
-            {/* Back button */}
-            <div className="max-w-7xl mx-auto px-6 md:px-12 pt-10 pb-6">
-              <motion.button
-                initial={{ opacity: 0, x: -16 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5 }}
-                onClick={() => router.push("/#projetos")}
-                className="flex items-center gap-2 text-offwhite/40 hover:text-offwhite text-sm font-sans transition-colors duration-300 group"
+      <main className="min-h-svh bg-black pt-20 md:pt-24">
+        <section className="bg-black">
+          <div>
+            <div className="max-w-7xl mx-auto px-6 md:px-12 pt-8 pb-6">
+              <Link
+                href="/#projetos"
+                className="inline-flex items-center gap-2 py-3 text-offwhite/70 hover:text-offwhite text-sm font-sans transition-colors duration-200 group"
               >
-                <span className="transition-transform duration-300 group-hover:-translate-x-1">←</span>
+                <ArrowLeft className="transition-transform duration-200 group-hover:-translate-x-1" />
                 {tp.backBtn}
-              </motion.button>
+              </Link>
             </div>
 
-            {/* Project header */}
             <div className="max-w-7xl mx-auto px-6 md:px-12 pb-10">
-              <motion.div
-                initial={{ opacity: 0, y: 24 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                className="flex items-center gap-3 mb-6"
-              >
-                <span className="text-xs px-3 py-1.5 border border-accent text-accent font-sans tracking-wide rounded-full">
-                  {project.type[locale]}
-                </span>
-                <span className="w-1 h-1 rounded-full bg-offwhite/20" />
-                <span className="text-xs text-offwhite/40 font-sans">{project.year}</span>
-              </motion.div>
-
-              <motion.h1
-                initial={{ opacity: 0, y: 24 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.18 }}
-                className="font-display text-5xl md:text-7xl font-light text-offwhite leading-tight mb-6"
-              >
+              <h1 className="font-display text-5xl md:text-7xl font-light text-offwhite leading-tight [overflow-wrap:break-word]">
                 {project.name}
-              </motion.h1>
-
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.26 }}
-                className="flex flex-wrap gap-2"
-              >
-                {project.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-xs px-3 py-1.5 border border-accent/40 text-accent/80 font-sans tracking-wide rounded-full"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </motion.div>
+              </h1>
+              <p className="mt-4 text-base font-sans text-offwhite/70">
+                {project.type[locale]}, {project.year}
+              </p>
             </div>
 
             {/* ── Hero visual ── */}
-            <motion.div
-              initial={{ opacity: 0, y: 32 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.3 }}
-              className="max-w-7xl mx-auto px-6 md:px-12 pb-16"
-            >
+            <div className="max-w-7xl mx-auto px-6 md:px-12 pb-16">
               {/* Site preview */}
               {project.siteImage && (
                 <>
                   <div
-                    className="hidden md:block relative w-full rounded-2xl overflow-hidden border border-offwhite/10 shadow-2xl shadow-black/60"
-                    style={{ height: "70vh" }}
+                    className="site-scroll-frame hidden md:block relative w-full rounded-2xl overflow-hidden border border-offwhite/10"
+                    style={{ height: "min(70vh, 760px)", ["--frame-h" as string]: "min(70vh, 760px)" }}
                   >
                     <img
                       src={project.siteImage}
@@ -392,7 +329,10 @@ export default function ProjectPageContent({ slug }: { slug: string }) {
                       style={{ display: "block", willChange: "transform" }}
                     />
                   </div>
-                  <div className="block md:hidden relative w-full aspect-[4/5] rounded-2xl overflow-hidden border border-offwhite/10 shadow-2xl shadow-black/60">
+                  <div
+                    className="site-scroll-frame block md:hidden relative w-full rounded-2xl overflow-hidden border border-offwhite/10"
+                    style={{ height: "70svh", ["--frame-h" as string]: "70svh" }}
+                  >
                     <img
                       src={project.siteImageMobile ?? project.siteImage}
                       alt={`${project.name}, site mobile`}
@@ -417,70 +357,52 @@ export default function ProjectPageContent({ slug }: { slug: string }) {
                 <div className="relative max-w-3xl mx-auto">
                   <button
                     onClick={openLightboxSingle}
-                    className="relative group/img w-full rounded-2xl overflow-hidden border border-offwhite/10 shadow-2xl shadow-black/60 block cursor-pointer"
+                    className="relative group/img w-full rounded-2xl overflow-hidden border border-offwhite/10 block cursor-zoom-in"
                   >
                     <img
                       src={project.manual!}
                       alt={`${project.name}, identidade visual`}
                       className="w-full block"
                     />
-                    <div className="absolute inset-0 bg-black/0 group-hover/img:bg-black/40 transition-colors duration-300 flex items-center justify-center">
-                      <span className="opacity-0 group-hover/img:opacity-100 transition-opacity duration-300 bg-black/60 text-white text-xs px-4 py-2 rounded-full font-sans tracking-wide">
+                    <div className="absolute inset-0 bg-offwhite/0 group-hover/img:bg-offwhite/30 transition-colors duration-300 flex items-center justify-center">
+                      <span className="opacity-0 group-hover/img:opacity-100 group-focus-visible/img:opacity-100 transition-opacity duration-300 bg-offwhite/85 text-black text-sm px-4 py-2 rounded-full font-sans">
                         {tp.expandBtn}
                       </span>
                     </div>
                   </button>
                 </div>
               )}
-            </motion.div>
+            </div>
           </div>
         </section>
 
-        {/* ── Content section ── */}
-        <section className="bg-nearblack border-t border-offwhite/8">
-          <div className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24">
-            <div className={`grid grid-cols-1 gap-16 md:gap-24 ${project.image && !project.siteImage ? "md:grid-cols-2" : "md:grid-cols-2"}`}>
-              {/* Left: about + deliverables */}
-              <div>
-                <div className="mb-10">
-                  <h4 className="text-[10px] tracking-[0.25em] uppercase text-offwhite/55 font-sans mb-4">
-                    {tp.aboutLabel}
-                  </h4>
-                  <p className="text-offwhite/75 font-sans leading-relaxed text-base md:text-lg">
-                    {desc.description}
-                  </p>
-                </div>
-                <div className="mb-10">
-                  <h4 className="text-[10px] tracking-[0.25em] uppercase text-offwhite/55 font-sans mb-4">
-                    {tp.deliveredLabel}
-                  </h4>
-                  <p className="text-offwhite/75 font-sans leading-relaxed text-base md:text-lg">
-                    {desc.deliverables}
-                  </p>
-                </div>
-                {project.url && (
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group inline-flex items-center gap-3 px-6 py-3 bg-accent text-white text-sm font-medium hover:bg-offwhite hover:text-black transition-colors duration-300 rounded-lg"
-                  >
-                    {tp.visitBtn}
-                    <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-                  </a>
-                )}
-              </div>
-
-              {/* Right: brand cover for branding projects */}
+        <section className="bg-nearblack border-t border-offwhite/10">
+          <div className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24 grid grid-cols-1 md:grid-cols-[repeat(2,minmax(0,1fr))] gap-12 md:gap-24">
+            <div>
+              <h2 className="font-display text-2xl md:text-3xl font-light text-offwhite mb-4">{tp.aboutLabel}</h2>
+              <p className="max-w-[60ch] text-offwhite/80 font-sans leading-relaxed text-base md:text-lg">
+                {desc.description}
+              </p>
+            </div>
+            <div>
+              <h2 className="font-display text-2xl md:text-3xl font-light text-offwhite mb-4">{tp.deliveredLabel}</h2>
+              <p className="max-w-[60ch] text-offwhite/80 font-sans leading-relaxed text-base md:text-lg">
+                {desc.deliverables}
+              </p>
+              {project.url && (
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-8 inline-flex items-center gap-3 px-6 py-3 bg-accent text-black text-sm font-medium hover:bg-offwhite transition-colors duration-200 rounded-lg"
+                >
+                  {tp.visitBtn}
+                  <ArrowUpRight />
+                </a>
+              )}
               {!project.siteImage && project.image && (
-                <div className="flex flex-col justify-center">
-                  <div className="relative w-full rounded-xl overflow-hidden border border-offwhite/10 shadow-lg">
-                    <img
-                      src={project.image}
-                      alt={`${project.name}, capa`}
-                      className="w-full block"
-                    />
-                  </div>
+                <div className="mt-10 rounded-xl overflow-hidden">
+                  <img src={project.image} alt={`${project.name}, capa`} className="w-full block" />
                 </div>
               )}
             </div>
@@ -488,7 +410,7 @@ export default function ProjectPageContent({ slug }: { slug: string }) {
         </section>
 
         {/* Next project nav */}
-        <NextProjectBar currentSlug={slug} />
+        <NextProjectBar currentSlug={slug} label={tp.nextLabel} />
       </main>
 
       <AnimatePresence>

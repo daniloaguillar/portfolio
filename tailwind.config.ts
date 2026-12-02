@@ -10,7 +10,7 @@ const config: Config = {
     extend: {
       colors: {
         black: "#F5F5F0",
-        accent: "#e86869",
+        accent: "#c0434a",
         offwhite: "#252525",
         nearblack: "#e8e8e3",
       },

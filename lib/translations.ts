@@ -8,119 +8,107 @@ export const translations = {
       contact: "Contato",
     },
     hero: {
-      line1: "Design que",
-      line2: "resolve.",
-      line3: "Sites que ficam",
-      line4: "na memória.",
+      title: "Desenho marcas e coloco elas no ar.",
+      sub: "Identidade visual, landing pages e lojas Shopify. A marca e o site saem da mesma mesa.",
       cta: "Ver projetos",
-      year: "© 2026 Portfólio",
     },
     projects: {
       sectionTitle: "Projetos",
-      sectionSub: "Todo projeto começa com um problema pra resolver.\nO que fica é a solução.",
-      sectionSites: "Sites & Landing Pages",
-      sectionBranding: "Identidade Visual",
-      sectionCreatives: "Criativos & Social Media",
-      creativesSub: "Campanhas, posts e artes autorais. Clique para ampliar.",
+      sectionSites: "Sites e landing pages",
+      sectionBranding: "Identidade visual",
+      sectionCreatives: "Criativos e social media",
+      creativesSub: "Campanhas, posts e arte autoral. Clique numa peça para ver maior.",
       creativesPersonal: "Arte autoral",
       creativesSlides: "slides",
-      typeLabel: "Tipo",
-      view: "Ver projeto →",
-      viewAll: "Ver todos os projetos",
-      backBtn: "← Voltar ao portfólio",
+      backBtn: "Voltar aos projetos",
+      nextLabel: "Próximo projeto",
       aboutLabel: "Sobre o projeto",
       deliveredLabel: "O que foi feito",
       visitBtn: "Visitar site",
-      visitCaseBtn: "Ver case",
-      manualLabel: "Manual de marca",
       expandBtn: "Clique para ampliar",
-      openPdfBtn: "Abrir manual",
       items: {
         juliana: {
           description:
-            "Site pessoal da Juliana Goes, com um design ousado e cheio de personalidade. Usei tipografia expressiva e cores marcantes pra criar uma presença digital que chama atenção logo de cara.",
+            "Site pessoal da Juliana Goes. Ela tem uma presença forte, então o site também precisava ter: tipografia grande, cores marcantes e pouca coisa disputando a atenção.",
           deliverables:
-            "Direção visual, design de interface com tipografia expressiva e estrutura de conteúdo. Um site que combina com a identidade forte dela.",
+            "Direção visual, design de interface e organização do conteúdo.",
         },
-        stripoli: {
+        evida: {
           description:
-            "Landing page para a Clínica Strípoli, voltada à saúde emocional corporativa e ao atendimento da NR-1. O desafio foi transformar um tema técnico e regulatório numa experiência acolhedora e sensorial, que passa confiança e conduz a empresa até o agendamento de um diagnóstico.",
+            "Loja da Evida, marca de clear whey protein feita com fruta de verdade. A vitrine tinha que ter cara de suco, porque o cliente chega achando que whey é pesado e tem gosto ruim. Cada seção responde uma dessas dúvidas: o comparativo com whey comum, os vídeos de quem já toma, o FAQ.",
           deliverables:
-            "Design da landing page, hierarquia de conteúdo e identidade visual aplicada ao digital, com seções pensadas pra apresentar os serviços e converter visitas em contato.",
+            "Design e desenvolvimento da loja em Shopify: home, vitrine de produtos, comparativo, vídeos de clientes, FAQ e uma versão mobile feita para comprar rápido.",
         },
         fagulha: {
           description:
-            "Identidade digital para um estúdio criativo de personalidade forte. O desafio aqui foi equilibrar a parte mais artística com a clareza que o visitante precisa pra entender o que o estúdio faz.",
+            "Site novo do Estúdio Fagulha, escritório de arquitetura que atende incorporadoras. Quem visita é dono de construtora ou gerente de produto, então o site fala de terreno, aprovação e margem, e deixa as imagens dos projetos mostrarem o acabamento.",
           deliverables:
-            "Direção visual, design de interface, prototipagem e entrega dos assets. Pensei a navegação pra puxar o visitante pro universo do estúdio já no primeiro scroll.",
+            "Redesenho completo: estrutura de páginas, interface, textos de apoio, desenvolvimento e versão mobile. Entraram as soluções separadas por etapa da obra, os clientes, o feed do Instagram e um formulário que já pergunta a área de atuação de quem escreve.",
         },
         rm: {
           description:
-            "Site institucional da Agência RM Digital. A ideia foi passar autoridade no mercado digital com um visual limpo e profissional.",
+            "Site institucional da Agência RM Digital. Visual limpo e um caminho curto entre conhecer a agência e pedir um orçamento.",
           deliverables:
-            "Design de interface, arquitetura de informação e componentes pensados pra converter novos clientes.",
+            "Design de interface e organização das páginas.",
         },
         aprovo: {
           description:
-            "Presença digital para a Aprovo Projetos, especializada em legalização, infraestrutura e meio ambiente. O desafio foi pegar um assunto técnico e deixar a navegação simples, fácil de entender.",
+            "Site da Aprovo Projetos, que cuida de legalização, infraestrutura e meio ambiente. Como o assunto é técnico, cada serviço ganhou uma explicação curta, em linguagem de gente.",
           deliverables:
-            "Design de layout, hierarquia de conteúdo e identidade visual aplicada ao digital, pra passar credibilidade e deixar os serviços claros.",
+            "Layout, ordem do conteúdo e a identidade da empresa aplicada ao site.",
         },
         maison: {
           description:
-            "Landing page para a Maison Aura Beauty, com um visual elegante e bem organizado. Pensei cada seção pra transformar visita em agendamento, levando a pessoa naturalmente até o botão.",
+            "Landing page da Maison Aura Beauty. Visual elegante, seções bem separadas e o botão de agendamento sempre por perto.",
           deliverables:
-            "Direção visual, design das seções e identidade digital alinhada ao posicionamento premium da marca.",
+            "Direção visual, design das seções e a identidade da marca no digital.",
         },
         convi: {
           description:
-            "Landing page para uma marca de alimentos, feita pra converter. Montei a estrutura pra levar a pessoa do primeiro interesse até a ação sem perder o fio da história.",
+            "Landing page da Convi Foods, marca de alimentos. A página conta a história do produto em ordem e fecha com a chamada para comprar.",
           deliverables:
-            "Copywriting visual, design das seções e animações.",
+            "Copy visual, design das seções e animações.",
         },
         ediane: {
           description:
-            "Landing page para o Curso Trauma e Regulação, da psicóloga Ediane Ribeiro. Juntei a identidade visual que criei pro curso com uma estrutura que conduz a leitura e passa autoridade no assunto.",
+            "Landing page do Curso Trauma e Regulação, da psicóloga Ediane Ribeiro. Usei a identidade visual que criei para o curso e organizei o conteúdo para a leitura fluir até a inscrição.",
           deliverables:
-            "Identidade visual do curso, design da landing page e copywriting visual.",
+            "Identidade visual do curso, design da landing page e copy visual.",
         },
         capitalconsorcio: {
           description:
-            "Identidade visual para a Capital Consórcio, do mercado financeiro. Criei uma marca sólida, que passa confiança e ajuda a empresa a se destacar num setor bem concorrido.",
+            "Identidade visual da Capital Consórcio. Consórcio é um mercado com muita marca parecida, e a Capital precisava de uma que parecesse sólida e fosse fácil de reconhecer no meio das outras.",
           deliverables:
-            "Criação de logo, paleta de cores, tipografia, papelaria e manual de identidade visual.",
+            "Logo, paleta de cores, tipografia, papelaria e manual de identidade visual.",
         },
         bathaus: {
           description:
-            "Identidade visual para a Bathaus Engenharia, especializada em projetos hidráulicos e elétricos para obras em todo o Brasil. Criei uma marca técnica e confiável, que passa solidez e traduz a ideia de que todo projeto é a base do que fica de pé.",
+            "Identidade visual da Bathaus Engenharia, que faz projetos hidráulicos e elétricos para obras no Brasil inteiro. A marca parte de uma ideia simples: o projeto é a base de tudo que fica de pé.",
           deliverables:
-            "Criação de logo, paleta de cores, tipografia e identidade visual completa, do símbolo às aplicações da marca.",
+            "Logo, paleta de cores, tipografia e as aplicações da marca.",
         },
         traumaid: {
           description:
-            "Identidade visual para o Curso Trauma e Regulação, da psicóloga Ediane Ribeiro. Criei uma marca acolhedora, que respeita a sensibilidade do tema, e que depois virou base pra landing page do curso.",
+            "Identidade visual do Curso Trauma e Regulação, da psicóloga Ediane Ribeiro. O tema é delicado, então a marca é calma. Depois ela virou a base da landing page do curso.",
           deliverables:
-            "Criação de logo, identidade cromática, tipografia, aplicações digitais e manual de marca.",
+            "Logo, identidade cromática, tipografia, aplicações digitais e manual de marca.",
         },
         continente: {
           description:
-            "Identidade visual para o Continente Emocional, uma vivência presencial de regulação emocional para ansiedade conduzida pela psicóloga Ediane Ribeiro. Criei uma marca que acolhe e convida a pessoa a se reconectar com as próprias emoções.",
+            "Identidade visual do Continente Emocional, vivência presencial de regulação emocional para ansiedade com a psicóloga Ediane Ribeiro. A marca convida a pessoa a chegar com calma e olhar para as próprias emoções.",
           deliverables:
-            "Criação de logo, identidade cromática, tipografia, aplicações digitais e manual de marca.",
+            "Logo, identidade cromática, tipografia, aplicações digitais e manual de marca.",
         },
       },
     },
     about: {
       title: "Sobre",
-      titleItalic: "mim",
-      p1: "Sou o Danilo Aguillar, designer gráfico e de interfaces. Curto criar sites bonitos que funcionam de verdade.",
-      p2: "Cada projeto que faço recebe atenção do começo ao fim, da identidade visual à experiência de quem navega. Pra mim, um bom site não vale só pela beleza. Ele precisa comunicar com clareza e trazer resultado.",
-      photoPlaceholder: "Sua foto aqui",
+      p1: "Sou o Danilo Aguillar, designer gráfico e de interfaces.",
+      p2: "Quase sempre começo pela marca e termino no site. Assim o logo, as cores e a página falam a mesma língua, e você não precisa explicar a sua empresa duas vezes para duas pessoas diferentes.",
     },
     contact: {
-      line1: "Tem um projeto",
-      line2: "em",
-      line2italic: "mente?",
+      title: "Me conta o que você precisa.",
+      sub: "Pode ser um logo, um site ou os dois. A conversa começa no WhatsApp.",
       cta: "Chamar no WhatsApp",
     },
     footer: {
@@ -135,120 +123,108 @@ export const translations = {
       contact: "Contact",
     },
     hero: {
-      line1: "Design that",
-      line2: "delivers.",
-      line3: "Sites that stay",
-      line4: "in memory.",
+      title: "I design brands and put them online.",
+      sub: "Visual identity, landing pages and Shopify stores. The brand and the site come off the same desk.",
       cta: "See projects",
-      year: "© 2026 Portfolio",
     },
     projects: {
       sectionTitle: "Projects",
-      sectionSub: "Every project starts with a problem to solve.\nWhat remains is the solution.",
-      sectionSites: "Websites & Landing Pages",
-      sectionBranding: "Visual Identity",
-      sectionCreatives: "Creatives & Social Media",
-      creativesSub: "Campaigns, posts and personal artwork. Click to enlarge.",
+      sectionSites: "Sites and landing pages",
+      sectionBranding: "Visual identity",
+      sectionCreatives: "Creatives and social media",
+      creativesSub: "Campaigns, posts and personal work. Click a piece to see it larger.",
       creativesPersonal: "Personal work",
       creativesSlides: "slides",
-      typeLabel: "Type",
-      view: "View project →",
-      viewAll: "View all projects",
-      backBtn: "← Back to portfolio",
+      backBtn: "Back to projects",
+      nextLabel: "Next project",
       aboutLabel: "About the project",
-      deliveredLabel: "What was done",
+      deliveredLabel: "What I did",
       visitBtn: "Visit site",
-      visitCaseBtn: "View case",
-      manualLabel: "Brand manual",
-      expandBtn: "Click to expand",
-      openPdfBtn: "Open manual",
+      expandBtn: "Click to enlarge",
       items: {
         juliana: {
           description:
-            "Personal website for Juliana Goes, with a bold design full of personality. I used expressive typography and striking colors to build a digital presence that grabs attention right away.",
+            "Personal site for Juliana Goes. She has a strong presence, so the site needed one too: big type, bold colours and very little competing for attention.",
           deliverables:
-            "Visual direction, interface design with expressive typography and content structure. A site that matches her strong, distinctive identity.",
+            "Visual direction, interface design and content structure.",
         },
-        stripoli: {
+        evida: {
           description:
-            "Landing page for Clínica Strípoli, focused on corporate emotional health and compliance with NR-1, Brazil's psychosocial risk regulation. The challenge was turning a technical, regulatory topic into a warm, sensory experience that builds trust and guides companies toward booking a diagnosis.",
+            "Online store for Evida, a clear whey protein brand made with real fruit. The storefront had to look like juice, because people arrive thinking whey is heavy and tastes bad. Each section answers one of those doubts: the comparison with regular whey, videos from people who drink it, the FAQ.",
           deliverables:
-            "Landing page design, content hierarchy and visual identity applied to digital, with sections built to present the services and turn visits into contact.",
+            "Shopify store design and build: home, product showcase, comparison, customer videos, FAQ and a mobile version made for quick checkout.",
         },
         fagulha: {
           description:
-            "Digital identity for a creative studio with a strong personality. The challenge here was balancing the artistic side with the clarity people need to understand what the studio actually does.",
+            "New website for Estúdio Fagulha, an architecture office that works for real estate developers. Visitors are builders and product managers, so the site talks about land, permits and margin, and lets the project images show the finish.",
           deliverables:
-            "Visual direction, interface design, prototyping and asset delivery. I designed the navigation to pull visitors into the studio's world from the very first scroll.",
+            "Full redesign: page structure, interface, supporting copy, development and the mobile version. It now has services split by project stage, the client list, the Instagram feed and a contact form that asks what the visitor does.",
         },
         rm: {
           description:
-            "Institutional website for Agência RM Digital. The idea was to convey authority in the digital market with a clean, professional look.",
+            "Company site for Agência RM Digital. A clean look and a short path from meeting the agency to asking for a quote.",
           deliverables:
-            "Interface design, information architecture and components built to convert new clients.",
+            "Interface design and page structure.",
         },
         aprovo: {
           description:
-            "Digital presence for Aprovo Projetos, specialized in legalization, infrastructure and environmental work. The challenge was taking a technical subject and making the navigation simple and easy to follow.",
+            "Site for Aprovo Projetos, who handle permits, infrastructure and environmental work. The subject is technical, so each service got a short explanation in plain language.",
           deliverables:
-            "Layout design, content hierarchy and visual identity applied to digital, built to convey credibility and make the services clear.",
+            "Layout, content order and the company's identity applied to the site.",
         },
         maison: {
           description:
-            "Landing page for Maison Aura Beauty, with an elegant, well-organized layout. I designed each section to turn a visit into a booking, guiding people naturally toward the button.",
+            "Landing page for Maison Aura Beauty. An elegant look, clearly separated sections and the booking button always close by.",
           deliverables:
-            "Visual direction, section design and digital identity aligned with the brand's premium positioning.",
+            "Visual direction, section design and the brand's identity in digital.",
         },
         convi: {
           description:
-            "Landing page for a food brand, built to convert. I structured it to carry people from that first bit of interest all the way to the action without losing the thread.",
+            "Landing page for Convi Foods, a food brand. The page tells the product's story in order and closes with the call to buy.",
           deliverables:
-            "Visual copywriting, section design and animations.",
+            "Visual copy, section design and animations.",
         },
         ediane: {
           description:
-            "Landing page for the Curso Trauma e Regulação by psychologist Ediane Ribeiro. I paired the visual identity I made for the course with a structure that guides the reading and builds authority on the topic.",
+            "Landing page for the Trauma and Regulation course by psychologist Ediane Ribeiro. I used the visual identity I made for the course and laid out the content so the reading flows to sign-up.",
           deliverables:
-            "Course visual identity, landing page design and visual copywriting.",
+            "Course visual identity, landing page design and visual copy.",
         },
         capitalconsorcio: {
           description:
-            "Visual identity for Capital Consórcio, a financial market company. I created a solid brand that conveys trust and helps the company stand out in a crowded field.",
+            "Visual identity for Capital Consórcio. Consortium financing is a market full of look-alike brands, and Capital needed one that felt solid and was easy to spot among the others.",
           deliverables:
-            "Logo creation, color palette, typography, stationery and visual identity manual.",
+            "Logo, colour palette, typography, stationery and brand guidelines.",
         },
         bathaus: {
           description:
-            "Visual identity for Bathaus Engenharia, specialized in hydraulic and electrical engineering projects for construction sites across Brazil. I created a technical, trustworthy brand that conveys solidity and carries the idea that every project is the foundation of what stands.",
+            "Visual identity for Bathaus Engenharia, who design plumbing and electrical systems for building projects across Brazil. The brand starts from a simple idea: the project is the base of everything that stands.",
           deliverables:
-            "Logo creation, color palette, typography and a full visual identity, from the symbol to the brand applications.",
+            "Logo, colour palette, typography and brand applications.",
         },
         traumaid: {
           description:
-            "Visual identity for the Curso Trauma e Regulação by psychologist Ediane Ribeiro. I built a warm brand that respects how sensitive the subject is, and it later became the base for the course landing page.",
+            "Visual identity for the Trauma and Regulation course by psychologist Ediane Ribeiro. The subject is delicate, so the brand is calm. It later became the base of the course's landing page.",
           deliverables:
-            "Logo creation, chromatic identity, typography, digital applications and brand manual.",
+            "Logo, colour identity, typography, digital applications and brand guidelines.",
         },
         continente: {
           description:
-            "Visual identity for Continente Emocional, an in-person emotional regulation experience for anxiety led by psychologist Ediane Ribeiro. I created a brand that feels welcoming and invites people to reconnect with their own emotions.",
+            "Visual identity for Continente Emocional, an in-person emotional regulation experience for anxiety led by psychologist Ediane Ribeiro. The brand invites people to arrive calmly and look at their own emotions.",
           deliverables:
-            "Logo creation, chromatic identity, typography, digital applications and brand manual.",
+            "Logo, colour identity, typography, digital applications and brand guidelines.",
         },
       },
     },
     about: {
       title: "About",
-      titleItalic: "me",
-      p1: "I'm Danilo Aguillar, a graphic and interface designer. I love building beautiful websites that actually work.",
-      p2: "Every project I take on gets attention from start to finish, from the visual identity to how it feels to use. To me, a good website isn't only about looks. It has to communicate clearly and bring real results.",
-      photoPlaceholder: "Your photo here",
+      p1: "I'm Danilo Aguillar, a graphic and interface designer.",
+      p2: "I usually start with the brand and finish with the site. That way the logo, the colours and the page speak the same language, and you don't have to explain your business twice to two different people.",
     },
     contact: {
-      line1: "Got a project",
-      line2: "in",
-      line2italic: "mind?",
-      cta: "Message on WhatsApp",
+      title: "Tell me what you need.",
+      sub: "A logo, a site or both. The conversation starts on WhatsApp.",
+      cta: "Message me on WhatsApp",
     },
     footer: {
       copyright: "© 2026 Danilo Aguillar",
@@ -258,124 +234,112 @@ export const translations = {
   es: {
     nav: {
       projects: "Proyectos",
-      about: "Sobre",
+      about: "Sobre mí",
       contact: "Contacto",
     },
     hero: {
-      line1: "Diseño que",
-      line2: "resuelve.",
-      line3: "Sitios que quedan",
-      line4: "en la memoria.",
+      title: "Diseño marcas y las pongo en línea.",
+      sub: "Identidad visual, landing pages y tiendas Shopify. La marca y el sitio salen de la misma mesa.",
       cta: "Ver proyectos",
-      year: "© 2026 Portafolio",
     },
     projects: {
       sectionTitle: "Proyectos",
-      sectionSub: "Todo proyecto empieza con un problema para resolver.\nLo que queda es la solución.",
-      sectionSites: "Sitios web & Landing Pages",
-      sectionBranding: "Identidad Visual",
-      sectionCreatives: "Creativos & Social Media",
-      creativesSub: "Campañas, posts y obras personales. Haz clic para ampliar.",
-      creativesPersonal: "Obra personal",
+      sectionSites: "Sitios y landing pages",
+      sectionBranding: "Identidad visual",
+      sectionCreatives: "Creativos y redes sociales",
+      creativesSub: "Campañas, posts y arte propio. Haz clic en una pieza para verla más grande.",
+      creativesPersonal: "Arte propio",
       creativesSlides: "slides",
-      typeLabel: "Tipo",
-      view: "Ver proyecto →",
-      viewAll: "Ver todos los proyectos",
-      backBtn: "← Volver al portafolio",
+      backBtn: "Volver a los proyectos",
+      nextLabel: "Siguiente proyecto",
       aboutLabel: "Sobre el proyecto",
-      deliveredLabel: "Qué se hizo",
+      deliveredLabel: "Qué hice",
       visitBtn: "Visitar sitio",
-      visitCaseBtn: "Ver caso",
-      manualLabel: "Manual de marca",
-      expandBtn: "Haga clic para ampliar",
-      openPdfBtn: "Abrir manual",
+      expandBtn: "Clic para ampliar",
       items: {
         juliana: {
           description:
-            "Sitio personal de Juliana Goes, con un diseño audaz y lleno de personalidad. Usé tipografía expresiva y colores llamativos para crear una presencia digital que llama la atención enseguida.",
+            "Sitio personal de Juliana Goes. Ella tiene una presencia fuerte, así que el sitio también necesitaba tenerla: tipografía grande, colores marcados y poco compitiendo por la atención.",
           deliverables:
-            "Dirección visual, diseño de interfaz con tipografía expresiva y estructura de contenido. Un sitio que combina con su identidad fuerte.",
+            "Dirección visual, diseño de interfaz y organización del contenido.",
         },
-        stripoli: {
+        evida: {
           description:
-            "Landing page para la Clínica Strípoli, enfocada en la salud emocional corporativa y en el cumplimiento de la NR-1. El reto fue transformar un tema técnico y regulatorio en una experiencia acogedora y sensorial, que transmite confianza y lleva a la empresa a agendar un diagnóstico.",
+            "Tienda online de Evida, marca de clear whey protein hecha con fruta de verdad. La vitrina tenía que parecer jugo, porque la gente llega pensando que el whey es pesado y sabe mal. Cada sección responde una de esas dudas: el comparativo con el whey común, los videos de quien ya lo toma, el FAQ.",
           deliverables:
-            "Diseño de landing page, jerarquía de contenido e identidad visual aplicada al digital, con secciones pensadas para presentar los servicios y convertir visitas en contacto.",
+            "Diseño y desarrollo de la tienda en Shopify: home, vitrina de productos, comparativo, videos de clientes, FAQ y una versión mobile hecha para comprar rápido.",
         },
         fagulha: {
           description:
-            "Identidad digital para un estudio creativo de personalidad fuerte. El reto acá fue equilibrar la parte más artística con la claridad que la gente necesita para entender qué hace el estudio.",
+            "Sitio nuevo del Estúdio Fagulha, despacho de arquitectura que trabaja para promotoras inmobiliarias. Quien lo visita es dueño de constructora o gerente de producto, así que el sitio habla de terreno, permisos y margen, y deja que las imágenes de los proyectos muestren el acabado.",
           deliverables:
-            "Dirección visual, diseño de interfaz, prototipado y entrega de assets. Pensé la navegación para meter al visitante en el universo del estudio desde el primer scroll.",
+            "Rediseño completo: estructura de páginas, interfaz, textos de apoyo, desarrollo y versión móvil. Ahora tiene los servicios separados por etapa de obra, los clientes, el feed de Instagram y un formulario que pregunta a qué se dedica quien escribe.",
         },
         rm: {
           description:
-            "Sitio institucional de Agência RM Digital. La idea fue transmitir autoridad en el mercado digital con un diseño limpio y profesional.",
+            "Sitio institucional de la Agência RM Digital. Visual limpio y un camino corto entre conocer la agencia y pedir un presupuesto.",
           deliverables:
-            "Diseño de interfaz, arquitectura de información y componentes pensados para convertir nuevos clientes.",
+            "Diseño de interfaz y organización de las páginas.",
         },
         aprovo: {
           description:
-            "Presencia digital para Aprovo Projetos, especializada en legalización, infraestructura y medio ambiente. El reto fue tomar un tema técnico y dejar la navegación simple, fácil de entender.",
+            "Sitio de Aprovo Projetos, que se ocupa de legalización, infraestructura y medio ambiente. Como el tema es técnico, cada servicio tiene una explicación corta, en lenguaje de todos los días.",
           deliverables:
-            "Diseño de layout, jerarquía de contenido e identidad visual aplicada al digital, para transmitir credibilidad y dejar claros los servicios.",
+            "Layout, orden del contenido y la identidad de la empresa aplicada al sitio.",
         },
         maison: {
           description:
-            "Landing page para Maison Aura Beauty, con un diseño elegante y bien organizado. Pensé cada sección para convertir la visita en una reserva, llevando a la persona naturalmente hasta el botón.",
+            "Landing page de Maison Aura Beauty. Visual elegante, secciones bien separadas y el botón de reserva siempre a mano.",
           deliverables:
-            "Dirección visual, diseño de secciones e identidad digital alineada al posicionamiento premium de la marca.",
+            "Dirección visual, diseño de las secciones y la identidad de la marca en digital.",
         },
         convi: {
           description:
-            "Landing page para una marca de alimentos, hecha para convertir. Armé la estructura para llevar a la persona desde el primer interés hasta la acción sin perder el hilo.",
+            "Landing page de Convi Foods, marca de alimentos. La página cuenta la historia del producto en orden y cierra con la llamada a comprar.",
           deliverables:
-            "Copywriting visual, diseño de secciones y animaciones.",
+            "Copy visual, diseño de las secciones y animaciones.",
         },
         ediane: {
           description:
-            "Landing page para el Curso Trauma y Regulación de la psicóloga Ediane Ribeiro. Junté la identidad visual que creé para el curso con una estructura que guía la lectura y transmite autoridad en el tema.",
+            "Landing page del curso Trauma y Regulación, de la psicóloga Ediane Ribeiro. Usé la identidad visual que creé para el curso y organicé el contenido para que la lectura fluya hasta la inscripción.",
           deliverables:
-            "Identidad visual del curso, diseño de landing page y copywriting visual.",
+            "Identidad visual del curso, diseño de la landing page y copy visual.",
         },
         capitalconsorcio: {
           description:
-            "Identidad visual para Capital Consórcio, del mercado financiero. Creé una marca sólida, que transmite confianza y ayuda a la empresa a destacarse en un sector muy competitivo.",
+            "Identidad visual de Capital Consórcio. El consorcio es un mercado con muchas marcas parecidas, y Capital necesitaba una que se viera sólida y fuera fácil de reconocer entre las demás.",
           deliverables:
-            "Creación de logo, paleta de colores, tipografía, papelería y manual de identidad visual.",
+            "Logo, paleta de colores, tipografía, papelería y manual de identidad visual.",
         },
         bathaus: {
           description:
-            "Identidad visual para Bathaus Engenharia, especializada en proyectos hidráulicos y eléctricos para obras en todo Brasil. Creé una marca técnica y confiable, que transmite solidez y traduce la idea de que todo proyecto es la base de lo que se mantiene en pie.",
+            "Identidad visual de Bathaus Engenharia, que hace proyectos hidráulicos y eléctricos para obras en todo Brasil. La marca parte de una idea simple: el proyecto es la base de todo lo que queda en pie.",
           deliverables:
-            "Creación de logo, paleta de colores, tipografía e identidad visual completa, desde el símbolo hasta las aplicaciones de la marca.",
+            "Logo, paleta de colores, tipografía y las aplicaciones de la marca.",
         },
         traumaid: {
           description:
-            "Identidad visual para el Curso Trauma y Regulación de la psicóloga Ediane Ribeiro. Creé una marca cálida que respeta la sensibilidad del tema, y que después se convirtió en la base de la landing page del curso.",
+            "Identidad visual del curso Trauma y Regulación, de la psicóloga Ediane Ribeiro. El tema es delicado, así que la marca es tranquila. Después se convirtió en la base de la landing page del curso.",
           deliverables:
-            "Creación de logo, identidad cromática, tipografía, aplicaciones digitales y manual de marca.",
+            "Logo, identidad cromática, tipografía, aplicaciones digitales y manual de marca.",
         },
         continente: {
           description:
-            "Identidad visual para Continente Emocional, una vivencia presencial de regulación emocional para la ansiedad conducida por la psicóloga Ediane Ribeiro. Creé una marca acogedora que invita a la persona a reconectar con sus propias emociones.",
+            "Identidad visual de Continente Emocional, una vivencia presencial de regulación emocional para la ansiedad con la psicóloga Ediane Ribeiro. La marca invita a llegar con calma y mirar las propias emociones.",
           deliverables:
-            "Creación de logo, identidad cromática, tipografía, aplicaciones digitales y manual de marca.",
+            "Logo, identidad cromática, tipografía, aplicaciones digitales y manual de marca.",
         },
       },
     },
     about: {
-      title: "Sobre",
-      titleItalic: "mí",
-      p1: "Soy Danilo Aguillar, diseñador gráfico y de interfaces. Me gusta crear sitios bonitos que de verdad funcionan.",
-      p2: "Cada proyecto que hago recibe atención de principio a fin, desde la identidad visual hasta la experiencia de quien navega. Para mí, un buen sitio no se trata solo de belleza. Tiene que comunicar con claridad y traer resultados.",
-      photoPlaceholder: "Tu foto aquí",
+      title: "Sobre mí",
+      p1: "Soy Danilo Aguillar, diseñador gráfico y de interfaces.",
+      p2: "Casi siempre empiezo por la marca y termino en el sitio. Así el logo, los colores y la página hablan el mismo idioma, y no tienes que explicar tu empresa dos veces a dos personas distintas.",
     },
     contact: {
-      line1: "¿Tenés un proyecto",
-      line2: "en",
-      line2italic: "mente?",
-      cta: "Escribir en WhatsApp",
+      title: "Cuéntame qué necesitas.",
+      sub: "Un logo, un sitio o los dos. La conversación empieza en WhatsApp.",
+      cta: "Escríbeme por WhatsApp",
     },
     footer: {
       copyright: "© 2026 Danilo Aguillar",
